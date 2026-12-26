@@ -68,7 +68,7 @@ Todos los nombres, teléfonos, precios y citas de las capturas son inventados.
 
 Este repositorio es la presentación. El código, las pruebas y la documentación están en un repositorio privado.
 
-Si quieres platicar sobre el proyecto o sobre algo parecido, abre un [issue](https://github.com/PakoFX/citas-peluqueria/issues) y lo vemos.
+Si quieres platicar sobre el proyecto o sobre algo parecido, escríbeme a [franciscoxaviersal@gmail.com](mailto:franciscoxaviersal@gmail.com) y lo vemos.
 
 ## Autor
 
